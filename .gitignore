@@ -179,3 +179,12 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+#addedlines
+data/raw/
+  data/processed/
+  data/augmented/
+  data/restored/
+  models/*.pt
+  __pycache__/
+  *.pyc
+  test_output.jpg
