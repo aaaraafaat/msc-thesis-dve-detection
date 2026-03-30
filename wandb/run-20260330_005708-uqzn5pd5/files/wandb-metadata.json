@@ -1,0 +1,38 @@
+{
+  "os": "Windows-10-10.0.26200-SP0",
+  "python": "CPython 3.10.20",
+  "startedAt": "2026-03-29T18:57:08.460060Z",
+  "program": "<python with no main file>",
+  "git": {
+    "remote": "https://github.com/aaaraafaat/msc-thesis-dve-detection.git",
+    "commit": "44c43536bc14c96b0cd8dcc8a9f9679dd5387949"
+  },
+  "email": "aaaraafaat@outlook.com",
+  "root": "D:\\thesis-project\\msc-thesis-dve-detection",
+  "host": "Guess",
+  "executable": "D:\\Program Files\\anaconda3\\envs\\thesis\\python.exe",
+  "cpu_count": 14,
+  "cpu_count_logical": 20,
+  "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+  "gpu_count": 1,
+  "disk": {
+    "/": {
+      "total": "222887407616",
+      "used": "73217990656"
+    }
+  },
+  "memory": {
+    "total": "68382941184"
+  },
+  "gpu_nvidia": [
+    {
+      "name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "memoryTotal": "6439305216",
+      "cudaCores": 2560,
+      "architecture": "Ada",
+      "uuid": "GPU-88b1e2b5-6867-a591-5444-32f1985cf231"
+    }
+  ],
+  "cudaVersion": "13.1",
+  "writerId": "bnxhnsiil79iv35x6z41jglox3w22uj4"
+}
