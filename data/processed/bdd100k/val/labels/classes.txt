@@ -1,0 +1,10 @@
+bike
+bus
+car
+drivable area
+lane
+motor
+person
+rider
+train
+truck
