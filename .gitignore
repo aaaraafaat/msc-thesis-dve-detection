@@ -181,10 +181,8 @@ cython_debug/
 .cursorindexingignore
 #addedlines
 data/raw/
-  data/processed/
-  data/augmented/
-  data/restored/
-  models/*.pt
-  __pycache__/
-  *.pyc
-  test_output.jpg
+data/processed/
+data/augmented/
+data/restored/
+models/*.pt
+test_output.jpg
