@@ -186,3 +186,9 @@ data/augmented/
 data/restored/
 models/*.pt
 test_output.jpg
+runs/
+wandb/
+*.pt
+notebooks/runs/
+notebooks/path/
+notebooks/yolo_labels/

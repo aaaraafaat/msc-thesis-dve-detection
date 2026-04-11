@@ -1,4 +1,4 @@
-Dataset,Total Images,Width (min),Width (max),Width (mean),Height (min),Height (max),Height (mean)
+Dataset,Total,W_min,W_max,W_avg,H_min,H_max,H_avg
 BDD100K (train),70000,1280,1280,1280,720,720,720
 BDD100K (val),10000,1280,1280,1280,720,720,720
 BDD100K (test),20000,1280,1280,1280,720,720,720
