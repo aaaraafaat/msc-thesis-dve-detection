@@ -1,0 +1,11 @@
+{
+    "terminal.integrated.defaultProfile.windows": "Thesis CMD",
+    "terminal.integrated.profiles.windows": {
+        "Thesis CMD": {
+            "path": "cmd.exe",
+            "args": ["/k", "\"D:\\Program Files\\anaconda3\\condabin\\activate.bat\" && conda activate thesis"]
+        }
+    },
+    "python.defaultInterpreterPath": "D:\\Program Files\\anaconda3\\envs\\thesis\\python.exe",
+    "python.condaPath": "D:\\Program Files\\anaconda3\\condabin\\conda.bat"
+}
