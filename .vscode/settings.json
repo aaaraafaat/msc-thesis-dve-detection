@@ -1,11 +1,22 @@
 {
-    "terminal.integrated.defaultProfile.windows": "Thesis CMD",
-    "terminal.integrated.profiles.windows": {
-        "Thesis CMD": {
-            "path": "cmd.exe",
-            "args": ["/k", "\"D:\\Program Files\\anaconda3\\condabin\\activate.bat\" && conda activate thesis"]
-        }
-    },
-    "python.defaultInterpreterPath": "D:\\Program Files\\anaconda3\\envs\\thesis\\python.exe",
-    "python.condaPath": "D:\\Program Files\\anaconda3\\condabin\\conda.bat"
+  "terminal.integrated.defaultProfile.windows": "Thesis CMD",
+  "terminal.integrated.profiles.windows": {
+    "Thesis CMD": {
+      "path": "cmd.exe",
+      "args": [
+        "/K",
+        "call",
+        "D:\\Program Files\\anaconda3\\Scripts\\activate.bat",
+        "thesis"
+      ],
+      "icon": "beaker"
+    }
+  },
+  "python.defaultInterpreterPath": "D:\\Program Files\\anaconda3\\envs\\thesis\\python.exe",
+  "python.condaPath": "D:\\Program Files\\anaconda3\\condabin\\conda.bat",
+  "python.terminal.activateEnvironment": false,
+  "python.terminal.activateEnvInCurrentTerminal": false,
+  "jupyter.defaultInterpreter": "D:\\Program Files\\anaconda3\\envs\\thesis\\python.exe",
+  "python-envs.defaultEnvManager": "ms-python.python:conda",
+  "python-envs.defaultPackageManager": "ms-python.python:conda"
 }
