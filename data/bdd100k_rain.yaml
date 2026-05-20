@@ -1,4 +1,4 @@
-path: D:/thesis-project/msc-thesis-dve-detection/data/processed/bdd100k_rain
+path: D:/msc-thesis-dve-detection/data/processed/bdd100k_rain
 train: val/images
 val: val/images
 nc: 10

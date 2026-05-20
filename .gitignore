@@ -197,3 +197,6 @@ tmp.driveupload/
 .tmp.driveupload/
 **/.tmp.driveupload/
 **/tmp.driveupload/
+
+# Ignore all PyTorch model weights
+*.pt

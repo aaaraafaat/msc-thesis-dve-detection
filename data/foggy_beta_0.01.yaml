@@ -1,4 +1,4 @@
-path: D:/thesis-project/msc-thesis-dve-detection/data/processed/foggy_beta_0.01
+path: D:/msc-thesis-dve-detection/data/processed/foggy_beta_0.01
 train: train/images
 val: val/images
 nc: 8
