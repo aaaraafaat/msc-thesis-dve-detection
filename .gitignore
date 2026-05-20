@@ -192,3 +192,8 @@ wandb/
 notebooks/runs/
 notebooks/path/
 notebooks/yolo_labels/
+# Ignore Google Drive temporary upload folders
+tmp.driveupload/
+.tmp.driveupload/
+**/.tmp.driveupload/
+**/tmp.driveupload/
