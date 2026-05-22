@@ -1,5 +1,5 @@
 path: D:/msc-thesis-dve-detection/data/processed/bdd100k
 train: train/images
 val: val/images
-nc: 10
-names: ['bike', 'bus', 'car', 'motor', 'person', 'rider', 'traffic light', 'traffic sign', 'train', 'truck']
+nc: 8
+names: ['person', 'rider', 'car', 'truck', 'bus', 'train', 'motorcycle', 'bicycle']

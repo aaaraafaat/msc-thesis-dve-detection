@@ -1,5 +1,0 @@
-path: D:/msc-thesis-dve-detection/data/processed/bdd100k_rain
-train: val/images
-val: val/images
-nc: 10
-names: ['bike', 'bus', 'car', 'motor', 'person', 'rider', 'traffic light', 'traffic sign', 'train', 'truck']

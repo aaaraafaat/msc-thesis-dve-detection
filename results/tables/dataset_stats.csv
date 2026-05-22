@@ -1,6 +1,0 @@
-Dataset,Train Images,Val Images,Test Images,Total
-BDD100K,70000,10000,20000,100000
-COCO 2017,0,5000,0,5000
-Cityscapes,2975,500,0,3475
-Foggy Cityscapes,8925,1500,0,10425
-RTTS,0,4322,0,4322

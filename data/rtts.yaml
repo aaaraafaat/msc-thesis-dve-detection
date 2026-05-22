@@ -1,0 +1,5 @@
+path: D:/msc-thesis-dve-detection/data/processed/rtts
+train: images
+val: images
+nc: 8
+names: ['person', 'rider', 'car', 'truck', 'bus', 'train', 'motorcycle', 'bicycle']
