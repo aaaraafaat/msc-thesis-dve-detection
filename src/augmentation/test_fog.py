@@ -63,7 +63,7 @@ def main():
         ax.axis('off')
         
     plt.tight_layout()
-    output_path = "fog_test_results.png"
+    output_path = "results/figures/fog_test_results.png"
     plt.savefig(output_path, dpi=150)
     print(f"Saved results to {output_path}")
     plt.show()
