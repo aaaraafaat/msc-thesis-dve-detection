@@ -1,0 +1,4 @@
+detector,imgsz,n,inf_mean_ms,inf_median_ms,inf_p25,inf_p75,total_mean_ms
+yolo_nano,640,1000,6.97,6.15,5.99,7.43,10.67
+yolov8s,640,1000,10.49,10.44,10.41,10.47,13.9
+rtdetr_l,1280,1000,134.73,130.56,127.77,143.35,144.81
