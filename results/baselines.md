@@ -25,7 +25,7 @@ from COCO-pretrained weights. Evaluated on Cityscapes val (500 images, 10,168 in
 ## Inference speed
 - YOLO-nano: 1.6 ms/image
 - RT-DETR-L: 35.7 ms/image
-- (YOLOv8-S: not recorded — measure if needed for routing analysis)
+- (YOLOv8-S: not recorded — can be measured if needed for routing analysis)
 
 ## Checkpoints
 - `checkpoints/yolo_nano_clear.pt`

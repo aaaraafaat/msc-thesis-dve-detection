@@ -1,0 +1,13 @@
+detector,bin,imgsz,n_images,mAP50,mAP50_95
+yolo_nano,clear,640,500,0.4661,0.2806
+yolo_nano,light,640,501,0.4586,0.2704
+yolo_nano,moderate,640,523,0.3697,0.2083
+yolo_nano,heavy,640,476,0.2766,0.1563
+yolov8s,clear,640,500,0.5369,0.3323
+yolov8s,light,640,501,0.5139,0.3104
+yolov8s,moderate,640,523,0.4245,0.2459
+yolov8s,heavy,640,476,0.329,0.1861
+rtdetr_l,clear,1280,500,0.6419,0.4146
+rtdetr_l,light,1280,501,0.6153,0.401
+rtdetr_l,moderate,1280,523,0.5201,0.3329
+rtdetr_l,heavy,1280,476,0.388,0.2523
