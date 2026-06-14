@@ -1,0 +1,5 @@
+bin,chosen_detector,chosen_map5095,best_detector,best_map5095,map_given_up,chosen_latency_ms
+clear,rtdetr_l,0.4146,rtdetr_l,0.4146,0.0,134.73
+light,rtdetr_l,0.401,rtdetr_l,0.401,0.0,134.73
+moderate,rtdetr_l,0.3329,rtdetr_l,0.3329,0.0,134.73
+heavy,rtdetr_l,0.2523,rtdetr_l,0.2523,0.0,134.73

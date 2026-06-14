@@ -1,0 +1,11 @@
+system,eps,weighted_map5095,mean_latency_ms,mapping
+fixed:yolo_nano,-,0.2296,6.97,all->yolo_nano
+fixed:yolov8s,-,0.2694,10.49,all->yolov8s
+fixed:rtdetr_l,-,0.3512,134.73,all->rtdetr_l
+routed,0.0,0.3512,134.73,clear:rtdetr_l light:rtdetr_l moderate:rtdetr_l heavy:rtdetr_l
+routed,0.02,0.3512,134.73,clear:rtdetr_l light:rtdetr_l moderate:rtdetr_l heavy:rtdetr_l
+routed,0.05,0.3512,134.73,clear:rtdetr_l light:rtdetr_l moderate:rtdetr_l heavy:rtdetr_l
+routed,0.08,0.3354,105.16,clear:rtdetr_l light:rtdetr_l moderate:rtdetr_l heavy:yolov8s
+routed,0.1,0.2623,9.65,clear:yolov8s light:yolov8s moderate:yolov8s heavy:yolo_nano
+routed,0.12,0.2623,9.65,clear:yolov8s light:yolov8s moderate:yolov8s heavy:yolo_nano
+routed,0.15,0.2296,6.97,clear:yolo_nano light:yolo_nano moderate:yolo_nano heavy:yolo_nano

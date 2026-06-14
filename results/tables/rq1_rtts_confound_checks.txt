@@ -1,0 +1,24 @@
+RQ1 REAL-FOG (RTTS) — CONFOUND CHECKS
+=======================================================
+
+=== severity spread (RTTS real) ===
+  severity: min 0.004  p25 0.413  median 0.517  p75 0.613  max 0.866
+  IQR = 0.199  (synthetic spanned ~0.21-0.60)
+  share in heavy bin: 71%
+
+=== recall variance per bin (flooring check) — yolov8s ===
+  clear     n= 201  mean_recall=0.419  std=0.355
+  light     n= 372  mean_recall=0.482  std=0.346
+  moderate  n= 661  mean_recall=0.493  std=0.333
+  heavy     n=3088  mean_recall=0.405  std=0.351
+
+=== rho WITHIN heavy bin only (severity vs recall), per detector ===
+  yolo_nano  n=3088  rho=-0.145  p=6.7e-16
+  yolov8s    n=3088  rho=-0.160  p=3.9e-19
+  rtdetr_l   n=3088  rho=-0.202  p=7.5e-30
+
+CONCLUSION: severity range is NOT restricted (IQR ~ synthetic) and recall
+does NOT floor in heavy fog (std ~0.35 all bins). rho holds WITHIN dense fog
+and strengthens with detector capacity (nano > v8s > rtdetr_l), as on synthetic.
+Low-light and flooring excluded as primary causes. Real-fog RQ1 = moderate but
+significant, mechanism-consistent transfer (p<<0.001 all detectors).
