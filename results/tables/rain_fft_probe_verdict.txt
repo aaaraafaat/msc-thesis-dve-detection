@@ -1,0 +1,17 @@
+RAIN FFT STREAK-ENERGY PROBE -- NEGATIVE RESULT
+==================================================
+images: 120 rainy + 120 clear (BDD100K val, native res)
+RAINY: median=4.781e+04  mean=5.402e+04  IQR=[3.261e+04, 6.66e+04]
+CLEAR: median=5.791e+04  mean=6.539e+04  IQR=[4.187e+04, 8.246e+04]
+Mann-Whitney (rainy > clear): U=5655  p=9.98e-01
+
+VERDICT: estimator does NOT separate rainy from clear. Rainy scored LOWER
+than clear (opposite of hypothesis). The FFT score tracks high-frequency
+scene detail/sharpness, not rain: clear scenes have more fine detail; rain
+softens the image. BDD 'rainy' also conflates streaks with wet-road/spray/
+gloom (no coherent streak signature), and rain has no physical intensity
+parameter to calibrate against (unlike fog's beta).
+
+DECISION: restrict the validated severity framework to FOG. Report rain as
+an identified open problem / limitation. Revisit (different signal, e.g.
+gradient-orientation) only if supervisor wants rain as a validated axis.
