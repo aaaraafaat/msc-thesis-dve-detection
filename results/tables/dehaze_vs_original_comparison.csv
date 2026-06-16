@@ -1,0 +1,4 @@
+detector,orig_mean,deh_mean,mean_delta,images_helped,images_hurt,wilcoxon_p
+yolo_nano,0.354,0.3863,0.0323,0.2552,0.1092,0.0
+yolov8s,0.4254,0.4643,0.0389,0.2753,0.099,0.0
+rtdetr_l,0.3695,0.3993,0.0298,0.2478,0.109,0.0
