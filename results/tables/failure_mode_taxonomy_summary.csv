@@ -1,0 +1,5 @@
+mode,kind,n,mean_recall,mean_brightness,mean_saturation,mean_orange_index,defining_property,mechanism,citation
+Darkness,flaggable,10,0.125,47.3,48.1,5.1,brightness↓ (~47),low light → low dark-channel → fog under-read,He 2009 (airlight≈radiance); Bronte 2009 (night unhandled)
+Coloured dust,flaggable,37,0.245,137.8,145.2,63.5,"orange-cast↑ (~64), sat↑ (~145)",colored per-channel airlight breaks DCP's grey-airlight assumption,Wei 2025 (per-channel airlight Eq.2); Lee 2016 (sandstorm)
+Grey/bright uniform haze,flaggable,24,0.348,136.9,29.9,-0.2,"brightness↑ (~137), sat↓ (~30)",scene radiance ≈ airlight → no dark pixels,He 2009 (sky-region limit); Wang 2025 (brightness non-monotonic)
+Grey CONTENT-fog,invisible,201,0.111,117.1,65.2,2.0,brightness/sat/contrast ≈ CLEAR,dark scene content keeps dark-channel low → severity under-reads fog,Lee 2016 Eq.16 / Yang 2021 (dropped offset); He 2009 (scene-content limit)

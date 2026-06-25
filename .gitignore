@@ -200,3 +200,5 @@ tmp.driveupload/
 
 # Ignore all PyTorch model weights
 *.pt
+
+scratch/

@@ -1,0 +1,13 @@
+detector,slice,n,spearman_rho,p_value
+yolo_nano,overall (all bins),4322,-0.1258,1.0581228698634617e-16
+yolo_nano,fog only (exclude clear),4121,-0.1535,3.7384094647928483e-23
+yolo_nano,dense fog (mod+heavy),3749,-0.1553,1.1594903177806902e-21
+yolo_nano,heavy fog only,3088,-0.1446,6.651834222940477e-16
+yolov8s,overall (all bins),4322,-0.1519,1.0092836984998227e-23
+yolov8s,fog only (exclude clear),4121,-0.1706,2.7403917247339223e-28
+yolov8s,dense fog (mod+heavy),3749,-0.1757,2.1925459718635273e-27
+yolov8s,heavy fog only,3088,-0.1599,3.887241086863975e-19
+rtdetr_l,overall (all bins),4322,-0.1278,3.2583304383891936e-17
+rtdetr_l,fog only (exclude clear),4121,-0.165,1.5709019831605098e-26
+rtdetr_l,dense fog (mod+heavy),3749,-0.1866,1.033066689075074e-30
+rtdetr_l,heavy fog only,3088,-0.2022,7.536595570276204e-30
