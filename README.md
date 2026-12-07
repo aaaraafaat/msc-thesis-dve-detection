@@ -7,7 +7,7 @@ Author: Abu Jehad Arafat ([@aaaraafaat](https://github.com/aaaraafaat)) · Super
 
 ## TL;DR — the finding
 
-A cheap, training-free physics-based score (the **dark channel prior**, DCP) can estimate how badly fog will degrade object detection — **but only within a regime that cannot be defined from the image's appearance.** This work characterizes *where* and *why* it fails on real fog.
+A lightweight, training-free physics-based score (the **dark channel prior**, DCP) can estimate how badly fog will degrade object detection — **but only within a regime that cannot be defined from the image's appearance.** This work characterizes *where* and *why* it fails on real fog.
 
 On real fog (RTTS), the failures of the low-severity regime split into **two structurally different kinds**:
 
